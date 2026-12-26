@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:38:12Z",
+ "generated": "2026-12-26T11:04:37Z",
  "venues": {
   "ARR 2026": [
    {
@@ -1107,28 +1107,6 @@
    "source": "ccf-deadlines"
   },
   {
-   "venue": "EACL",
-   "year": 2026,
-   "label": "ARR Submission",
-   "category": "conference",
-   "date": "2025-10-06T23:59:59-12:00",
-   "event_dates": "March 25-27, 2026",
-   "place": "Rabat, Morocco (Hybrid)",
-   "link": "https://2026.eacl.org/",
-   "source": "ccf-deadlines"
-  },
-  {
-   "venue": "EACL",
-   "year": 2026,
-   "label": "Commitment deadline for papers reviewed by ARR",
-   "category": "conference",
-   "date": "2025-12-14T23:59:59-12:00",
-   "event_dates": "March 25-27, 2026",
-   "place": "Rabat, Morocco (Hybrid)",
-   "link": "https://2026.eacl.org/",
-   "source": "ccf-deadlines"
-  },
-  {
    "venue": "AAAI",
    "year": 2026,
    "label": "Submission deadline",
@@ -1148,28 +1126,6 @@
    "event_dates": "February 16-23, 2027",
    "place": "Montréal, Québec, Canada",
    "link": "https://aaai.org/conference/aaai/aaai-27/",
-   "source": "ccf-deadlines"
-  },
-  {
-   "venue": "IJCAI",
-   "year": 2026,
-   "label": "Submission deadline",
-   "category": "conference",
-   "date": "2026-01-19T23:59:59-12:00",
-   "event_dates": "August 18-21, 2026",
-   "place": "Bremen, Germany",
-   "link": "https://2026.ijcai.org/",
-   "source": "ccf-deadlines"
-  },
-  {
-   "venue": "IJCAI",
-   "year": 2027,
-   "label": "Separate satellite event: August 15-17, 2027, Hengqin, China",
-   "category": "conference",
-   "date": "2027-01-11T23:59:59-12:00",
-   "event_dates": "August 7-13, 2027",
-   "place": "Kyoto, Japan",
-   "link": "https://2027.ijcai.org/",
    "source": "ccf-deadlines"
   },
   {
